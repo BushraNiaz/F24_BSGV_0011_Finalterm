@@ -33,3 +33,5 @@ Prompt 07: Continue after the successful first Git commit. Complete the remainin
 Implementation note: ChatGPT supplied a Python helper to generate the remaining source files in task order.
 
 Prompt: Convert the CampusFix database from SQLite to PostgreSQL and preserve existing records. Verify the database integration using pgAdmin 4.
+
+Prompt: Guide me through capturing the remaining functional testing and PostgreSQL screenshots. Create a github_repo_link.txt file containing the public GitHub repository URL and update the final submission.
