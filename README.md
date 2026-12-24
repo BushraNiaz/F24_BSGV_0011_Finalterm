@@ -30,3 +30,6 @@ internet access. The default settings are for local development only.
 ## Tests and documentation
 Run `python manage.py test`. See `queries.txt` for ORM queries and
 `chatgpt_prompt.txt` for the AI assistance prompt log.
+
+## PostgreSQL Setup
+Database: campusfix_db. Set the DB_PASSWORD environment variable before running migrations and the server. Set CAMPUSFIX_DB=sqlite to use the SQLite fallback.

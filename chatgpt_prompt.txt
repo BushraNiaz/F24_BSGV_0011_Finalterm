@@ -31,3 +31,5 @@ Prompt 06: Follow the assessment instructions exactly. Create users, categories 
 
 Prompt 07: Continue after the successful first Git commit. Complete the remaining assessment steps quickly, and ensure that the GitHub repository is public.
 Implementation note: ChatGPT supplied a Python helper to generate the remaining source files in task order.
+
+Prompt: Convert the CampusFix database from SQLite to PostgreSQL and preserve existing records. Verify the database integration using pgAdmin 4.
