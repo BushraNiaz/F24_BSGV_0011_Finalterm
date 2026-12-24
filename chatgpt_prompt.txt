@@ -28,3 +28,6 @@ Explain the project configuration process in detail, including the creation of t
 
 ==================================================
 Prompt 06: Follow the assessment instructions exactly. Create users, categories and tickets through Django admin. Use terminal commands wherever appropriate to save time and identify important screenshots for assessment evidence.
+
+Prompt 07: Continue after the successful first Git commit. Complete the remaining assessment steps quickly, and ensure that the GitHub repository is public.
+Implementation note: ChatGPT supplied a Python helper to generate the remaining source files in task order.
