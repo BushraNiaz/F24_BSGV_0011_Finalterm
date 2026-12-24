@@ -15,6 +15,9 @@
         <h5>Description</h5>
         <div class="bg-light rounded p-3 mb-4">{{ ticket.description|linebreaksbr }}</div>
         <a href="{% url 'ticket_list' %}" class="btn btn-outline-secondary">Back to Tickets</a>
+        {% if user == ticket.reporter %}
+        <a href="{% url 'ticket_update' ticket.pk %}" class="btn btn-primary ms-2">Edit</a>
+        {% endif %}
     </div>
 </div>
 {% endblock %}
