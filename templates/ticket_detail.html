@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block title %}Ticket Details | CampusFix{% endblock %}
+{% block content %}
+<div class="card shadow-sm">
+    <div class="card-body p-4 p-md-5">
+        <p class="text-secondary">Ticket #{{ ticket.pk }}</p>
+        <h1 class="fw-bold">{{ ticket.title }}</h1>
+        <hr>
+        <div class="row g-3">
+            <div class="col-md-6"><strong>Priority</strong><p>{{ ticket.priority }}</p></div>
+            <div class="col-md-6"><strong>Category</strong><p>{{ ticket.category.name }}</p></div>
+            <div class="col-md-6"><strong>Reporter</strong><p>{{ ticket.reporter.username }}</p></div>
+            <div class="col-md-6"><strong>Created Date</strong><p>{{ ticket.created_at|date:"d M Y" }}</p></div>
+        </div>
+        <h5>Description</h5>
+        <div class="bg-light rounded p-3 mb-4">{{ ticket.description|linebreaksbr }}</div>
+        <a href="{% url 'ticket_list' %}" class="btn btn-outline-secondary">Back to Tickets</a>
+    </div>
+</div>
+{% endblock %}
