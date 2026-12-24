@@ -1,0 +1,30 @@
+CampusFix - Web Programming Final Assessment
+Student ID: F24_BSGV_0011
+Course Code: CS3633
+Project Name: helpdesk_project
+Application Name: tickets
+
+CHATGPT PROMPT LOG
+
+English translations and summaries of actual requests.
+
+==================================================
+
+Prompt 01: Assessment Requirements and Project Planning
+
+Review the provided Web Programming final assessment paper and the Windows Python and GitHub setup guides. Guide me step by step through the development of the CampusFix application using Python and Django. Ensure that all assessment requirements are followed. Help me maintain Git commits, create a public GitHub repository, document my prompts, and prepare for the final viva.
+
+==================================================
+
+Prompt 02: Development Environment Verification
+
+Review my terminal screenshot to verify the Python installation, Git installation, and GitHub SSH connection. Guide me through the creation of a Django project using F24_BSGV_0011_Finalterm as the main project folder name.
+
+==================================================
+
+Prompt 03: Project Configuration and Documentation
+
+Explain the project configuration process in detail, including the creation of the .gitignore, chatgpt_prompt.txt, and requirements.txt files. Follow the assessment requirements, use Bootstrap 5 for frontend development, and maintain clean, readable, and well-organized code. Document my requests in professional English and explain important concepts to help me prepare for the viva.
+
+==================================================
+Prompt 06: Follow the assessment instructions exactly. Create users, categories and tickets through Django admin. Use terminal commands wherever appropriate to save time and identify important screenshots for assessment evidence.
